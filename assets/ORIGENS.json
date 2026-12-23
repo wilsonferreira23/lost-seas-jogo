@@ -995,7 +995,8 @@
    "comporta_baixo_1": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_giro)",
    "comporta_baixo_2": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_giro)",
    "mesa_vela": "montada com as peças de mesa_vazia e mesa_jantar",
-   "mesa_simples": "montada com as peças de mesa_vazia e mesa_jantar"
+   "mesa_simples": "montada com as peças de mesa_vazia e mesa_jantar",
+   "bento_descoberto": "montado com a pose caída de bento_poses e martelo_bento"
   },
   "autoria": "LOST SEAS (arte original do projeto)",
   "ferramenta": "tools/arte",
