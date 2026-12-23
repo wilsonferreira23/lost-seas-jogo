@@ -934,8 +934,6 @@
    "guincho_0": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_giro)",
    "guincho_1": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_giro)",
    "guincho_2": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_giro)",
-   "pesos_0": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_giro)",
-   "pesos_1": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_giro)",
    "viga_caida": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_giro)",
    "viga_erguida": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_giro)",
    "cadeira_virada": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_giro)",
@@ -996,7 +994,13 @@
    "comporta_baixo_2": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_giro)",
    "mesa_vela": "montada com as peças de mesa_vazia e mesa_jantar",
    "mesa_simples": "montada com as peças de mesa_vazia e mesa_jantar",
-   "bento_descoberto": "montado com a pose caída de bento_poses e martelo_bento"
+   "bento_descoberto": "montado com a pose caída de bento_poses e martelo_bento",
+   "peso_grande_0": "montado com o peso e a madeira da prancha obj_giro",
+   "peso_grande_1": "montado com o peso e a madeira da prancha obj_giro",
+   "peso_medio_0": "montado com o peso e a madeira da prancha obj_giro",
+   "peso_medio_1": "montado com o peso e a madeira da prancha obj_giro",
+   "peso_pequeno_0": "montado com o peso e a madeira da prancha obj_giro",
+   "peso_pequeno_1": "montado com o peso e a madeira da prancha obj_giro"
   },
   "autoria": "LOST SEAS (arte original do projeto)",
   "ferramenta": "tools/arte",
