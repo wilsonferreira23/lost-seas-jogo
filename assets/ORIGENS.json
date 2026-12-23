@@ -1,0 +1,1152 @@
+{
+ "characters/atirador.png": {
+  "origem": "gerado via Codex a partir de art/personagens/adrian.png (prompt atirador)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "characters/atirador_poses.png": {
+  "origem": "gerado via Codex a partir de folha atirador (prompt rendidos)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "characters/bento.png": {
+  "origem": "gerado via Codex a partir de art/04-personagens.png e da caminhada de art/personagens/adrian.png (prompts gente_nova, bento_andar, bento_ataque, parados)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "characters/bento_poses.png": {
+  "origem": "gerado via Codex a partir de folha de caminhada (prompt bento_poses)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "characters/capitao_morto.png": {
+  "origem": "gerado via Codex a partir de art/05-tiles-assets.png (prompts capitao_morto, capitao_golpe)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "characters/capitao_morto_queda.png": {
+  "origem": "gerado via Codex a partir de folha capitao_morto (prompt quedas)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "characters/duarte.png": {
+  "origem": "gerado via Codex a partir de art/04-personagens.png e da caminhada de art/personagens/adrian.png (prompts gente_nova, duarte_andar, duarte_ataque, parados)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "characters/duarte_poses.png": {
+  "origem": "gerado via Codex a partir de folha de caminhada (prompt duarte_poses)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "characters/elias.png": {
+  "origem": "parado: recorte de art/personagens/adrian.png; resto: gerado via Codex a partir de art/personagens/adrian.png (prompts teste_adrian, adrian_ataque, adrian_golpes, elias_forte, elias_carregar)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "characters/elias_poses.png": {
+  "origem": "gerado via Codex a partir de folha de caminhada (prompt elias_poses)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "characters/esqueleto.png": {
+  "origem": "gerado via Codex a partir de art/05-tiles-assets.png (prompt esqueleto)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "characters/esqueleto_escudo.png": {
+  "origem": "gerado via Codex a partir de art/05-tiles-assets.png (prompt esqueleto_escudo)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "characters/esqueleto_escudo_queda.png": {
+  "origem": "gerado via Codex a partir de folha esqueleto_escudo (prompt quedas)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "characters/esqueleto_lanca.png": {
+  "origem": "gerado via Codex a partir de art/05-tiles-assets.png (prompt esqueleto_lanca)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "characters/esqueleto_lanca_queda.png": {
+  "origem": "gerado via Codex a partir de folha esqueleto_lanca (prompt quedas)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "characters/esqueleto_queda.png": {
+  "origem": "gerado via Codex a partir de folha esqueleto (prompt quedas)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "characters/estivador.png": {
+  "origem": "gerado via Codex a partir de art/04-personagens.png (prompts gente_nova, figurantes_porto); passo derivado por código",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "characters/extras.png": {
+  "origem": "gerado via Codex a partir de art/personagens/adrian.png e art/03-porto-combate.png (prompts adrian_extra, figurantes)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "characters/ines.png": {
+  "origem": "gerado via Codex a partir de art/04-personagens.png e da caminhada de art/personagens/adrian.png (prompts gente_nova, ines_andar, ines_ataque, parados)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "characters/ines_poses.png": {
+  "origem": "gerado via Codex a partir de folha de caminhada (prompt ines_poses)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "characters/mara.png": {
+  "origem": "parado: recorte de art/personagens/mara.png; resto: gerado via Codex a partir de art/personagens/mara.png (prompts mara_andar, mara_ataque)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "characters/mara_poses.png": {
+  "origem": "gerado via Codex a partir de folha de caminhada (prompt mara_poses)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "characters/mercadora.png": {
+  "origem": "gerado via Codex a partir de art/04-personagens.png (prompts gente_nova, figurantes_porto); passo derivado por código",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "characters/moradora.png": {
+  "origem": "gerado via Codex a partir de art/04-personagens.png (prompts gente_nova, figurantes_porto); passo derivado por código",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "characters/nico.png": {
+  "origem": "gerado via Codex a partir de art/04-personagens.png e da caminhada de art/personagens/adrian.png (prompts gente_nova, nico_andar, nico_ataque, parados)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "characters/nico_poses.png": {
+  "origem": "gerado via Codex a partir de folha de caminhada (prompt nico_poses)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "characters/pescador.png": {
+  "origem": "gerado via Codex a partir de art/04-personagens.png (prompts gente_nova, figurantes_porto); passo derivado por código",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "characters/saqueador.png": {
+  "origem": "gerado via Codex a partir de art/personagens/adrian.png (prompt saqueador)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "characters/saqueador_poses.png": {
+  "origem": "gerado via Codex a partir de folha saqueador (prompt rendidos)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "fx/fx.png": {
+  "origem": "código próprio (tools/arte/fx.py), cores de art/03-porto-combate.png",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "fx/nevoa.png": {
+  "origem": "código próprio (tools/arte/fx.py), tom de art/08-biomas.png",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "historia/amanhecer.png": {
+  "origem": "gerado via Codex a partir de art/ e das folhas do jogo (prompt historia_amanhecer)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "historia/cemiterio.png": {
+  "origem": "gerado via Codex a partir de art/ e das folhas do jogo (prompt historia_cemiterio)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "historia/fogueira_dois.png": {
+  "origem": "gerado via Codex a partir de art/ e das folhas do jogo (prompt historia_fogueira_dois)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "historia/ilha.png": {
+  "origem": "gerado via Codex a partir de art/ e das folhas do jogo (prompt historia_ilha)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "historia/pai_porta.png": {
+  "origem": "gerado via Codex a partir de art/ e das folhas do jogo (prompt historia_pai_porta)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "historia/pai_sai.png": {
+  "origem": "gerado via Codex a partir de art/ e das folhas do jogo (prompt historia_pai_sai)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "historia/partida.png": {
+  "origem": "gerado via Codex a partir de art/ e das folhas do jogo (prompt historia_seis_partem)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "historia/reboque.png": {
+  "origem": "gerado via Codex a partir de art/ e das folhas do jogo (prompt historia_reboque)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "historia/tempestade.png": {
+  "origem": "gerado via Codex a partir de art/ e das folhas do jogo (prompt historia_tempestade)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "items/anel_aurora.png": {
+  "origem": "gerado via Codex a partir da folha itens (prompt itens_v2)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "items/bolsa_bento.png": {
+  "origem": "gerado via Codex a partir da folha itens (prompt itens_v2)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "items/cannon2.png": {
+  "origem": "gerado via Codex a partir de art/07-interface.png e 05-tiles-assets.png (prompt itens)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "items/carta_nautica.png": {
+  "origem": "gerado via Codex a partir da folha itens (prompt itens_v2)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "items/compass.png": {
+  "origem": "recorte de art/05-tiles-assets.png",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "items/compass2.png": {
+  "origem": "gerado via Codex a partir de art/07-interface.png e 05-tiles-assets.png (prompt itens)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "items/coracao.png": {
+  "origem": "recorte de art/06-cavernas-menu.png",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "items/coracao_vazio.png": {
+  "origem": "recorte de art/06-cavernas-menu.png, dessaturado",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "items/defesa.png": {
+  "origem": "gerado via Codex a partir da folha itens (prompt icones_golpes)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "items/desenho_porta.png": {
+  "origem": "gerado via Codex a partir da folha itens (prompt itens_v2)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "items/diario.png": {
+  "origem": "gerado via Codex a partir de art/05-tiles-assets.png (prompt obj_porto)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "items/giro.png": {
+  "origem": "gerado via Codex a partir da folha itens (prompt icones_golpes)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "items/hull2.png": {
+  "origem": "gerado via Codex a partir de art/07-interface.png e 05-tiles-assets.png (prompt itens)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "items/martelo.png": {
+  "origem": "gerado via Codex a partir da folha itens (prompt itens_v2)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "items/moeda_nico.png": {
+  "origem": "gerado via Codex a partir da folha itens (prompt itens_v2)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "items/peca_leme.png": {
+  "origem": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_estaleiro)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "items/pergaminho.png": {
+  "origem": "recorte de art/06-cavernas-menu.png",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "items/pistola.png": {
+  "origem": "gerado via Codex a partir da folha itens (prompt icones_golpes)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "items/rajada.png": {
+  "origem": "gerado via Codex a partir da folha itens (prompt icones_golpes)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "items/registros.png": {
+  "origem": "gerado via Codex a partir da folha itens (prompt itens_v2)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "items/remedio.png": {
+  "origem": "gerado via Codex a partir da folha itens (prompt itens_v2)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "items/sabre2.png": {
+  "origem": "gerado via Codex a partir de art/07-interface.png e 05-tiles-assets.png (prompt itens)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "menu/ceu.png": {
+  "origem": "referencias/codex/menu_ceu_mar.png",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "menu/leme.png": {
+  "origem": "referencias/codex/menu_placas.png",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "menu/logo.png": {
+  "origem": "referencias/codex/logo.png",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "menu/mar.png": {
+  "origem": "referencias/codex/menu_ceu_mar.png",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "menu/navio.png": {
+  "origem": "referencias/codex/menu_navio.png",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "menu/palmeira.png": {
+  "origem": "referencias/codex/menu_frente.png",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "menu/placa.png": {
+  "origem": "referencias/codex/menu_placas.png",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "menu/placa_acesa.png": {
+  "origem": "referencias/codex/menu_placas.png",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "menu/placa_acesa_grande.png": {
+  "origem": "referencias/codex/menu_placas.png",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "menu/placa_gasta.png": {
+  "origem": "referencias/codex/menu_placas.png",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "menu/placa_grande.png": {
+  "origem": "referencias/codex/menu_placas.png",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "menu/quedas.png": {
+  "origem": "referencias/codex/menu_terra.png",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "menu/rochas.png": {
+  "origem": "referencias/codex/menu_frente.png",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "menu/samambaia.png": {
+  "origem": "referencias/codex/menu_frente.png",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "menu/terra.png": {
+  "origem": "referencias/codex/menu_terra.png",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "portraits/bento.png": {
+  "origem": "recorte de art/04-personagens.png",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "portraits/duarte.png": {
+  "origem": "gerado via Codex a partir de art/04-personagens.png (prompt gente_nova)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "portraits/duarte_luto.png": {
+  "origem": "gerado via Codex a partir de art/04-personagens.png (prompt retratos_luto)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "portraits/elias.png": {
+  "origem": "recorte de art/04-personagens.png",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "portraits/elias_luto.png": {
+  "origem": "gerado via Codex a partir de art/04-personagens.png (prompt retratos_luto)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "portraits/estivador.png": {
+  "origem": "gerado via Codex a partir de art/04-personagens.png (prompt gente_nova)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "portraits/ines.png": {
+  "origem": "gerado via Codex a partir de art/04-personagens.png (prompt gente_nova)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "portraits/ines_luto.png": {
+  "origem": "gerado via Codex a partir de art/04-personagens.png (prompt retratos_luto)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "portraits/mara.png": {
+  "origem": "recorte de art/04-personagens.png",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "portraits/mara_ferido.png": {
+  "origem": "gerado via Codex a partir de art/04-personagens.png (prompt retratos_ferido)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "portraits/mara_luto.png": {
+  "origem": "gerado via Codex a partir de art/04-personagens.png (prompt retratos_ferido)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "portraits/mercadora.png": {
+  "origem": "gerado via Codex a partir de art/04-personagens.png (prompt gente_nova)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "portraits/moradora.png": {
+  "origem": "recorte de art/04-personagens.png",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "portraits/nico.png": {
+  "origem": "gerado via Codex a partir de art/04-personagens.png (prompt gente_nova)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "portraits/nico_ferido.png": {
+  "origem": "gerado via Codex a partir de art/04-personagens.png (prompt retratos_ferido)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "portraits/nico_luto.png": {
+  "origem": "gerado via Codex a partir de art/04-personagens.png (prompt retratos_ferido)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "portraits/pescador.png": {
+  "origem": "gerado via Codex a partir de art/04-personagens.png (prompt gente_nova)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "props/props.png": {
+  "origem": {
+   "palmeira1": "recorte de art/05-tiles-assets.png",
+   "palmeira2": "recorte de art/05-tiles-assets.png",
+   "palmeira3": "recorte de art/05-tiles-assets.png",
+   "arbusto1": "recorte de art/05-tiles-assets.png",
+   "arbusto2": "recorte de art/05-tiles-assets.png",
+   "arbusto3": "recorte de art/05-tiles-assets.png",
+   "ruina_portico": "recorte de art/05-tiles-assets.png",
+   "circulo_ruina": "recorte de art/05-tiles-assets.png",
+   "entrada_caverna": "recorte de art/05-tiles-assets.png",
+   "taverna": "recorte de art/05-tiles-assets.png",
+   "piramide": "recorte de art/05-tiles-assets.png",
+   "bau_fechado": "recorte de art/05-tiles-assets.png",
+   "bau_aberto": "recorte de art/05-tiles-assets.png",
+   "relicario": "recorte de art/05-tiles-assets.png",
+   "farol": "recorte de art/01-navegacao.png",
+   "templo": "recorte de art/02-ilha.png",
+   "coluna1": "recorte de art/02-ilha.png",
+   "estatua": "recorte de art/02-ilha.png",
+   "altar": "recorte de art/06-cavernas-menu.png",
+   "bandeira_tridente": "recorte de art/06-cavernas-menu.png",
+   "mosaico": "recorte de art/06-cavernas-menu.png",
+   "cachoeira": "recorte de art/08-biomas.png",
+   "barraca_vermelha": "recorte de art/03-porto-combate.png",
+   "barraca_roxa": "recorte de art/03-porto-combate.png",
+   "mesa_taverna": "recorte de art/03-porto-combate.png",
+   "casa_palha": "recorte de art/01-navegacao.png",
+   "cais_poste": "recorte de art/03-porto-combate.png",
+   "bote": "recorte de art/02-ilha.png",
+   "pedra_onda": "recorte de art/02-ilha.png",
+   "pedra_sol": "recorte de art/02-ilha.png",
+   "pedra_montanha": "recorte de art/02-ilha.png",
+   "rocha1": "recorte de art/02-ilha.png",
+   "rocha2": "recorte de art/01-navegacao.png",
+   "rocha3": "recorte de art/02-ilha.png",
+   "penhasco2": "recorte de art/08-biomas.png",
+   "arvore_antiga": "recorte de art/08-biomas.png",
+   "rocha_mar1": "recorte de art/01-navegacao.png",
+   "rocha_mar2": "recorte de art/01-navegacao.png",
+   "rocha_mar3": "recorte de art/01-navegacao.png",
+   "rocha_mar4": "recorte de art/01-navegacao.png",
+   "coral1": "recorte de art/01-navegacao.png",
+   "coral2": "recorte de art/01-navegacao.png",
+   "coral3": "recorte de art/01-navegacao.png",
+   "coral4": "recorte de art/01-navegacao.png",
+   "coral5": "recorte de art/01-navegacao.png",
+   "coral6": "recorte de art/01-navegacao.png",
+   "escavado_x": "recorte de art/05-tiles-assets.png",
+   "arco": "gerado via Codex a partir de art/02-ilha.png e 06-cavernas-menu.png (prompt obj_ruinas)",
+   "muro": "gerado via Codex a partir de art/02-ilha.png e 06-cavernas-menu.png (prompt obj_ruinas)",
+   "coluna2": "gerado via Codex a partir de art/02-ilha.png e 06-cavernas-menu.png (prompt obj_ruinas)",
+   "escada": "gerado via Codex a partir de art/02-ilha.png e 06-cavernas-menu.png (prompt obj_ruinas)",
+   "estatua_barbada": "gerado via Codex a partir de art/02-ilha.png e 06-cavernas-menu.png (prompt obj_ruinas)",
+   "marco_apagado": "gerado via Codex a partir de art/02-ilha.png e 06-cavernas-menu.png (prompt obj_ruinas)",
+   "marco_aceso": "gerado via Codex a partir de art/02-ilha.png e 06-cavernas-menu.png (prompt obj_ruinas)",
+   "cristal1": "gerado via Codex a partir de art/02-ilha.png e 06-cavernas-menu.png (prompt obj_ruinas)",
+   "pedra_cinza": "gerado via Codex a partir de art/02-ilha.png e 06-cavernas-menu.png (prompt obj_ruinas)",
+   "pedra_azul": "gerado via Codex a partir de art/02-ilha.png e 06-cavernas-menu.png (prompt obj_ruinas)",
+   "pedra_branca": "gerado via Codex a partir de art/02-ilha.png e 06-cavernas-menu.png (prompt obj_ruinas)",
+   "cristal2": "gerado via Codex a partir de art/02-ilha.png e 06-cavernas-menu.png (prompt obj_ruinas)",
+   "palmeira_caida": "gerado via Codex a partir de art/08-biomas.png e 02-ilha.png (prompt obj_natureza)",
+   "samambaia": "gerado via Codex a partir de art/08-biomas.png e 02-ilha.png (prompt obj_natureza)",
+   "flor1": "gerado via Codex a partir de art/08-biomas.png e 02-ilha.png (prompt obj_natureza)",
+   "monstera": "gerado via Codex a partir de art/08-biomas.png e 02-ilha.png (prompt obj_natureza)",
+   "arvore_morta": "gerado via Codex a partir de art/08-biomas.png e 02-ilha.png (prompt obj_natureza)",
+   "vitoria_regia": "gerado via Codex a partir de art/08-biomas.png e 02-ilha.png (prompt obj_natureza)",
+   "junco": "gerado via Codex a partir de art/08-biomas.png e 02-ilha.png (prompt obj_natureza)",
+   "samambaia_seca": "gerado via Codex a partir de art/08-biomas.png e 02-ilha.png (prompt obj_natureza)",
+   "arbusto_vulcanico": "gerado via Codex a partir de art/08-biomas.png e 02-ilha.png (prompt obj_natureza)",
+   "penhasco1": "gerado via Codex a partir de art/08-biomas.png e 02-ilha.png (prompt obj_natureza)",
+   "basalto1": "gerado via Codex a partir de art/08-biomas.png e 02-ilha.png (prompt obj_natureza)",
+   "basalto2": "gerado via Codex a partir de art/08-biomas.png e 02-ilha.png (prompt obj_natureza)",
+   "naufragio": "gerado via Codex a partir de art/08-biomas.png e 03-porto-combate.png (prompt obj_marcos)",
+   "farol_varanda": "gerado via Codex a partir de art/08-biomas.png e 03-porto-combate.png (prompt obj_marcos)",
+   "oficina": "gerado via Codex a partir de art/08-biomas.png e 03-porto-combate.png (prompt obj_marcos)",
+   "cabine": "gerado via Codex a partir de art/08-biomas.png e 03-porto-combate.png (prompt obj_marcos)",
+   "fumarola": "gerado via Codex a partir de art/08-biomas.png e 03-porto-combate.png (prompt obj_marcos)",
+   "poste_lanterna": "gerado via Codex a partir de art/03-porto-combate.png e 05-tiles-assets.png (prompt obj_porto)",
+   "placa_missoes": "gerado via Codex a partir de art/03-porto-combate.png e 05-tiles-assets.png (prompt obj_porto)",
+   "bigorna": "gerado via Codex a partir de art/03-porto-combate.png e 05-tiles-assets.png (prompt obj_porto)",
+   "rede": "gerado via Codex a partir de art/03-porto-combate.png e 05-tiles-assets.png (prompt obj_porto)",
+   "bandeira": "gerado via Codex a partir de art/03-porto-combate.png e 05-tiles-assets.png (prompt obj_porto)",
+   "caixas": "gerado via Codex a partir de art/03-porto-combate.png e 05-tiles-assets.png (prompt obj_porto)",
+   "suprimentos": "gerado via Codex a partir de art/03-porto-combate.png e 05-tiles-assets.png (prompt obj_porto)",
+   "carga": "gerado via Codex a partir de art/03-porto-combate.png e 05-tiles-assets.png (prompt obj_porto)",
+   "fogueira": "gerado via Codex a partir de art/03-porto-combate.png e 05-tiles-assets.png (prompt obj_porto)",
+   "tocha": "gerado via Codex a partir de art/03-porto-combate.png e 05-tiles-assets.png (prompt obj_porto)",
+   "mesa_atlas": "gerado via Codex a partir de art/03-porto-combate.png e 05-tiles-assets.png (prompt obj_porto)",
+   "mesa": "gerado via Codex a partir de art/03-porto-combate.png e 05-tiles-assets.png (prompt obj_porto)",
+   "garrafa": "gerado via Codex a partir de art/03-porto-combate.png e 05-tiles-assets.png (prompt obj_porto)",
+   "buraco": "gerado via Codex a partir de art/03-porto-combate.png e 05-tiles-assets.png (prompt obj_porto)",
+   "diario": "gerado via Codex a partir de art/03-porto-combate.png e 05-tiles-assets.png (prompt obj_porto)",
+   "carta": "gerado via Codex a partir de art/03-porto-combate.png e 05-tiles-assets.png (prompt obj_porto)",
+   "mesa_jantar": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_navio1)",
+   "leme_navio": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_navio1)",
+   "canhao_conves": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_navio1)",
+   "escada_navio": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_navio1)",
+   "beliche": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_navio1)",
+   "cama_capitao": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_navio1)",
+   "escrivaninha": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_navio1)",
+   "estante": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_navio1)",
+   "mapa_parede": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_navio1)",
+   "bancada_oficina": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_navio1)",
+   "ferramentas_parede": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_navio1)",
+   "tabuas": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_navio2)",
+   "maca": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_navio2)",
+   "armario_remedios": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_navio2)",
+   "caixa_remedios": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_navio2)",
+   "porta_navio": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_navio2)",
+   "janela_navio": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_navio2)",
+   "lampiao_navio": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_navio2)",
+   "fogao_navio": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_navio2)",
+   "mesa_cartas": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_navio2)",
+   "espadas_treino": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_navio2)",
+   "banco_duarte": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_navio2)",
+   "amarras": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_navio2)",
+   "fonte_pedra": "gerado via Codex a partir de art/02-ilha.png e 05-tiles-assets.png (prompt obj_praia)",
+   "tenda": "gerado via Codex a partir de art/02-ilha.png e 05-tiles-assets.png (prompt obj_praia)",
+   "saco_dormir": "gerado via Codex a partir de art/02-ilha.png e 05-tiles-assets.png (prompt obj_praia)",
+   "cama_nico": "gerado via Codex a partir de art/02-ilha.png e 05-tiles-assets.png (prompt obj_praia)",
+   "tronco_banco": "gerado via Codex a partir de art/02-ilha.png e 05-tiles-assets.png (prompt obj_praia)",
+   "barris_agua": "gerado via Codex a partir de art/02-ilha.png e 05-tiles-assets.png (prompt obj_praia)",
+   "marca_antiga": "gerado via Codex a partir de art/02-ilha.png e 05-tiles-assets.png (prompt obj_praia)",
+   "bolsa_bento": "gerado via Codex a partir de art/02-ilha.png e 05-tiles-assets.png (prompt obj_praia)",
+   "ossada": "gerado via Codex a partir de art/02-ilha.png e 05-tiles-assets.png (prompt obj_praia)",
+   "boia": "gerado via Codex a partir de art/02-ilha.png e 05-tiles-assets.png (prompt obj_praia)",
+   "escrivaninha_velha": "gerado via Codex a partir de art/02-ilha.png e 05-tiles-assets.png (prompt obj_praia)",
+   "estante_quebrada": "gerado via Codex a partir de art/02-ilha.png e 05-tiles-assets.png (prompt obj_praia)",
+   "cama_velha": "gerado via Codex a partir de art/02-ilha.png e 05-tiles-assets.png (prompt obj_praia)",
+   "destroco1": "gerado via Codex a partir de art/02-ilha.png e 05-tiles-assets.png (prompt obj_praia)",
+   "placa_oficina": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_extra)",
+   "lona": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_extra)",
+   "pegadas": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_extra)",
+   "destroco2": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_extra)",
+   "destroco3": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_extra)",
+   "naufragio_aurora": "gerado via Codex a partir de art/05-tiles-assets.png e 08-biomas.png (prompt naufragio_aurora)",
+   "andorinha_atracado": "gerado via Codex a partir de art/01-navegacao.png (prompt andorinha_atracado)",
+   "construcao_antiga": "gerado via Codex a partir de art/02-ilha.png (prompt construcao_antiga)",
+   "porta_selada": "gerado via Codex a partir de art/02-ilha.png e 06-cavernas-menu.png (prompt porta_selada)",
+   "mecanismo": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_galeria)",
+   "barra_selo": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_galeria)",
+   "raizes": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_galeria)",
+   "boca_canal": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_galeria)",
+   "estalagmites": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_galeria)",
+   "estalactites": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_galeria)",
+   "desmoronamento": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_galeria)",
+   "desmoronamento_vao": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_galeria)",
+   "arco_raiz": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_galeria)",
+   "cabeca_pedra": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_galeria)",
+   "barco_preso": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_galeria)",
+   "corrente": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_galeria)",
+   "moedas": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_cemiterio)",
+   "moedas2": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_cemiterio)",
+   "talha": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_cemiterio)",
+   "talha_caida": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_cemiterio)",
+   "nomes_proa": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_cemiterio)",
+   "brasao": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_cemiterio)",
+   "registro": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_cemiterio)",
+   "martelo_bento": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_cemiterio)",
+   "bento_corpo": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_cemiterio)",
+   "canhao_velho": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_cemiterio)",
+   "ancora": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_cemiterio)",
+   "bau_velho": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_cemiterio)",
+   "nau_galera": "gerado via Codex a partir de art/05-tiles-assets.png e 08-biomas.png (prompt navios_mortos)",
+   "nau_coca": "gerado via Codex a partir de art/05-tiles-assets.png e 08-biomas.png (prompt navios_mortos)",
+   "nau_galeao": "gerado via Codex a partir de art/05-tiles-assets.png e 08-biomas.png (prompt navios_mortos)",
+   "nau_escuna": "gerado via Codex a partir de art/05-tiles-assets.png e 08-biomas.png (prompt navios_mortos)",
+   "cais_velho": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_estaleiro)",
+   "cais_quebrado": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_estaleiro)",
+   "oficina_velha": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_estaleiro)",
+   "peca_leme": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_estaleiro)",
+   "tabuas_parede": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_estaleiro)",
+   "tabuas_abertas": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_estaleiro)",
+   "porta_barrada": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_estaleiro)",
+   "cama_pai": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_estaleiro)",
+   "pai_corpo": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_estaleiro)",
+   "mesa_pai": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_estaleiro)",
+   "barco_cavalete": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_estaleiro)",
+   "pilha_tabuas": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_estaleiro)",
+   "barraca_la": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_entreposto)",
+   "barraca_peixe": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_entreposto)",
+   "balanca": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_entreposto)",
+   "sacos_la": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_entreposto)",
+   "sacos_graos": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_entreposto)",
+   "carrinho": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_entreposto)",
+   "poste_flamulas": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_entreposto)",
+   "jarros": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_entreposto)",
+   "marco_sol": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_entreposto)",
+   "poca_mare": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_entreposto)",
+   "poca_mare_seca": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_entreposto)",
+   "varal_rede": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_entreposto)",
+   "cama_nico_vazia": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_epilogo)",
+   "mapas_mara": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_epilogo)",
+   "leme_quebrado": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_epilogo)",
+   "mesa_vazia": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_epilogo)",
+   "cabide": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_epilogo)",
+   "bancada_bento": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_epilogo2)",
+   "banco_duarte_vazio": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_epilogo2)",
+   "caixa_ines": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_epilogo2)",
+   "lata_gengibre": "gerado via Codex a partir de art/01-navegacao.png (prompt obj_epilogo2)",
+   "sobrado": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_diversos)",
+   "guindaste": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_diversos)",
+   "carga_suspensa": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_diversos)",
+   "escombros": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_diversos)",
+   "cogumelos_ambar": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_diversos)",
+   "algas_acesas": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_diversos)",
+   "estrela_mar": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_diversos)",
+   "bandeirolas": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_diversos)",
+   "desenhos_mara": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_diversos)",
+   "peca_selo": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_diversos)",
+   "moeda_no_chao": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_diversos)",
+   "anel_no_chao": "gerado via Codex a partir de art/03-porto-combate.png (prompt obj_diversos)",
+   "destroco_vivo2": "gerado via Codex a partir de art/08-biomas.png (prompt obj_mar2)",
+   "bote_virado": "gerado via Codex a partir de art/08-biomas.png (prompt obj_mar2)",
+   "recife": "gerado via Codex a partir de art/08-biomas.png (prompt obj_mar2)",
+   "pedra_alta": "gerado via Codex a partir de art/08-biomas.png (prompt pedra_alta)",
+   "banco_coral1": "gerado via Codex a partir de art/01-navegacao.png (prompt bancos_coral)",
+   "banco_coral2": "gerado via Codex a partir de art/01-navegacao.png (prompt bancos_coral)",
+   "banco_coral3": "gerado via Codex a partir de art/01-navegacao.png (prompt bancos_coral)",
+   "banco_coral4": "gerado via Codex a partir de art/01-navegacao.png (prompt bancos_coral)",
+   "banco_coral5": "gerado via Codex a partir de art/01-navegacao.png (prompt bancos_coral)",
+   "banco_coral6": "gerado via Codex a partir de art/01-navegacao.png (prompt bancos_coral)",
+   "banco_coral7": "gerado via Codex a partir de art/01-navegacao.png (prompt bancos_coral)",
+   "banco_coral8": "gerado via Codex a partir de art/01-navegacao.png (prompt bancos_coral)",
+   "banco_coral9": "gerado via Codex a partir de art/01-navegacao.png (prompt bancos_coral)",
+   "pedras_parede": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_paredes)",
+   "contraforte": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_paredes)",
+   "degrau_rocha": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_paredes)",
+   "coluna_rocha": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_paredes)",
+   "muro_claro": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_paredes)",
+   "pilastra_onda": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_paredes)",
+   "nicho_vazio": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_paredes)",
+   "nicho_aceso": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_paredes)",
+   "braseiro_apagado": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_paredes)",
+   "braseiro_aceso": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_paredes)",
+   "tocha_parede": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_paredes)",
+   "musgo_aceso": "gerado via Codex a partir de art/06-cavernas-menu.png (prompt obj_paredes)",
+   "conchas_quebradas": "gerado via Codex a partir de art/05-tiles-assets.png (prompt conchas_quebradas)",
+   "barril_agua": "gerado via Codex a partir de art/01-navegacao.png e 03-porto-combate.png (prompt obj_carga1)",
+   "caixa_pregos": "gerado via Codex a partir de art/01-navegacao.png e 03-porto-combate.png (prompt obj_carga1)",
+   "queijo": "gerado via Codex a partir de art/01-navegacao.png e 03-porto-combate.png (prompt obj_carga1)",
+   "saco_sal": "gerado via Codex a partir de art/01-navegacao.png e 03-porto-combate.png (prompt obj_carga1)",
+   "barril_carga": "gerado via Codex a partir de art/01-navegacao.png e 03-porto-combate.png (prompt obj_carga1)",
+   "fardo_la": "gerado via Codex a partir de art/01-navegacao.png e 03-porto-combate.png (prompt obj_carga1)",
+   "caixote_farinha": "gerado via Codex a partir de art/01-navegacao.png e 03-porto-combate.png (prompt obj_carga1)",
+   "caixote_remedio": "gerado via Codex a partir de art/01-navegacao.png e 03-porto-combate.png (prompt obj_carga1)",
+   "caixote_rede": "gerado via Codex a partir de art/01-navegacao.png e 03-porto-combate.png (prompt obj_carga1)",
+   "lona_enrolada": "gerado via Codex a partir de art/01-navegacao.png e 03-porto-combate.png (prompt obj_carga1)",
+   "lenha": "gerado via Codex a partir de art/01-navegacao.png e 03-porto-combate.png (prompt obj_carga1)",
+   "panela": "gerado via Codex a partir de art/01-navegacao.png e 03-porto-combate.png (prompt obj_carga1)",
+   "tronco_curto": "gerado via Codex a partir de art/01-navegacao.png e 03-porto-combate.png (prompt obj_carga1)",
+   "cipo": "gerado via Codex a partir de art/01-navegacao.png e 03-porto-combate.png (prompt obj_carga1)",
+   "lampiao_apagado": "gerado via Codex a partir de art/01-navegacao.png e 03-porto-combate.png (prompt obj_carga1)",
+   "lampiao_aceso": "gerado via Codex a partir de art/01-navegacao.png e 03-porto-combate.png (prompt obj_carga1)",
+   "pedra_peso": "gerado via Codex a partir de art/01-navegacao.png e 03-porto-combate.png (prompt obj_carga2)",
+   "tabua_reta": "gerado via Codex a partir de art/01-navegacao.png e 03-porto-combate.png (prompt obj_carga2)",
+   "corda_rolo": "gerado via Codex a partir de art/01-navegacao.png e 03-porto-combate.png (prompt obj_carga2)",
+   "rede_dobrada": "gerado via Codex a partir de art/01-navegacao.png e 03-porto-combate.png (prompt obj_carga2)",
+   "caixa_banquinho": "gerado via Codex a partir de art/01-navegacao.png e 03-porto-combate.png (prompt obj_carga2)",
+   "ferro_longo": "gerado via Codex a partir de art/01-navegacao.png e 03-porto-combate.png (prompt obj_carga2)",
+   "ferro_curto": "gerado via Codex a partir de art/01-navegacao.png e 03-porto-combate.png (prompt obj_carga2)",
+   "garrafa_bilhete": "gerado via Codex a partir de art/01-navegacao.png e 03-porto-combate.png (prompt obj_carga2)",
+   "boia_pesca": "gerado via Codex a partir de art/01-navegacao.png e 03-porto-combate.png (prompt obj_carga2)",
+   "bau_tito": "gerado via Codex a partir de art/01-navegacao.png e 03-porto-combate.png (prompt obj_carga2)",
+   "botao": "gerado via Codex a partir de art/01-navegacao.png e 03-porto-combate.png (prompt obj_carga2)",
+   "colher": "gerado via Codex a partir de art/01-navegacao.png e 03-porto-combate.png (prompt obj_carga2)",
+   "meio_prato": "gerado via Codex a partir de art/01-navegacao.png e 03-porto-combate.png (prompt obj_carga2)",
+   "tabua_pintada": "gerado via Codex a partir de art/01-navegacao.png e 03-porto-combate.png (prompt obj_carga2)",
+   "conchas_grandes": "gerado via Codex a partir de art/01-navegacao.png e 03-porto-combate.png (prompt obj_carga2)",
+   "pedra_tartaruga": "gerado via Codex a partir de art/01-navegacao.png e 03-porto-combate.png (prompt obj_carga2)",
+   "espelho_0": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_giro)",
+   "espelho_1": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_giro)",
+   "espelho_2": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_giro)",
+   "guincho_0": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_giro)",
+   "guincho_1": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_giro)",
+   "guincho_2": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_giro)",
+   "pesos_0": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_giro)",
+   "pesos_1": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_giro)",
+   "viga_caida": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_giro)",
+   "viga_erguida": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_giro)",
+   "cadeira_virada": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_giro)",
+   "canteiro_gengibre": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_giro)",
+   "barricada": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_giro)",
+   "sino": "gerado via Codex a partir de art/01-navegacao.png e 06-cavernas-menu.png (prompt obj_extra2)",
+   "escova_canhao": "gerado via Codex a partir de art/01-navegacao.png e 06-cavernas-menu.png (prompt obj_extra2)",
+   "saco_polvora": "gerado via Codex a partir de art/01-navegacao.png e 06-cavernas-menu.png (prompt obj_extra2)",
+   "balas_canhao": "gerado via Codex a partir de art/01-navegacao.png e 06-cavernas-menu.png (prompt obj_extra2)",
+   "pavio": "gerado via Codex a partir de art/01-navegacao.png e 06-cavernas-menu.png (prompt obj_extra2)",
+   "cebolas": "gerado via Codex a partir de art/01-navegacao.png e 06-cavernas-menu.png (prompt obj_extra2)",
+   "batatas": "gerado via Codex a partir de art/01-navegacao.png e 06-cavernas-menu.png (prompt obj_extra2)",
+   "jarra_agua": "gerado via Codex a partir de art/01-navegacao.png e 06-cavernas-menu.png (prompt obj_extra2)",
+   "peixe": "gerado via Codex a partir de art/01-navegacao.png e 06-cavernas-menu.png (prompt obj_extra2)",
+   "grade_fechada": "gerado via Codex a partir de art/01-navegacao.png e 06-cavernas-menu.png (prompt obj_extra2)",
+   "grade_aberta": "gerado via Codex a partir de art/01-navegacao.png e 06-cavernas-menu.png (prompt obj_extra2)",
+   "anel_lua_0": "gerado via Codex a partir de art/02-ilha.png (prompt obj_aneis)",
+   "anel_lua_1": "gerado via Codex a partir de art/02-ilha.png (prompt obj_aneis)",
+   "anel_lua_2": "gerado via Codex a partir de art/02-ilha.png (prompt obj_aneis)",
+   "anel_sol_0": "gerado via Codex a partir de art/02-ilha.png (prompt obj_aneis)",
+   "anel_sol_1": "gerado via Codex a partir de art/02-ilha.png (prompt obj_aneis)",
+   "anel_sol_2": "gerado via Codex a partir de art/02-ilha.png (prompt obj_aneis)",
+   "anel_agua_0": "gerado via Codex a partir de art/02-ilha.png (prompt obj_aneis)",
+   "anel_agua_1": "gerado via Codex a partir de art/02-ilha.png (prompt obj_aneis)",
+   "desenho_barcos": "gerado via Codex a partir de art/02-ilha.png (prompt desenhos_parede)",
+   "desenho_barra": "gerado via Codex a partir de art/02-ilha.png (prompt desenhos_parede)",
+   "desenho_ouvidos": "gerado via Codex a partir de art/02-ilha.png (prompt desenhos_parede)",
+   "beliche_balde": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_cena2)",
+   "mesa_pregada": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_cena2)",
+   "abrigo_galhos": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_cena2)",
+   "grade_prato": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_cena2)",
+   "letreiro_andorinha": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_cena2)",
+   "poste_boia": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_cena2)",
+   "trepadeira": "gerado via Codex a partir de art/03-porto-combate.png, 05-tiles-assets.png e 02-ilha.png (prompt obj_cais2)",
+   "barco_pesca": "gerado via Codex a partir de art/03-porto-combate.png, 05-tiles-assets.png e 02-ilha.png (prompt obj_cais2)",
+   "gaivota_pousada": "gerado via Codex a partir de art/03-porto-combate.png, 05-tiles-assets.png e 02-ilha.png (prompt obj_cais2)",
+   "ossos_monte": "gerado via Codex a partir de art/03-porto-combate.png, 05-tiles-assets.png e 02-ilha.png (prompt obj_cais2)",
+   "barril": "gerado via Codex a partir de art/03-porto-combate.png, 05-tiles-assets.png e 02-ilha.png (prompt obj_cais2)",
+   "barris": "gerado via Codex a partir de art/03-porto-combate.png, 05-tiles-assets.png e 02-ilha.png (prompt obj_cais2)",
+   "caixa": "gerado via Codex a partir de art/03-porto-combate.png, 05-tiles-assets.png e 02-ilha.png (prompt obj_cais2)",
+   "banco": "gerado via Codex a partir de art/03-porto-combate.png, 05-tiles-assets.png e 02-ilha.png (prompt obj_cais2)",
+   "riscos_madeira": "gerado via Codex a partir de art/06-cavernas-menu.png e 02-ilha.png (prompt obj_cemiterio2)",
+   "costelas_parede": "gerado via Codex a partir de art/06-cavernas-menu.png e 02-ilha.png (prompt obj_cemiterio2)",
+   "vela_parede": "gerado via Codex a partir de art/06-cavernas-menu.png e 02-ilha.png (prompt obj_cemiterio2)",
+   "rocha_cracas": "gerado via Codex a partir de art/06-cavernas-menu.png e 02-ilha.png (prompt obj_cemiterio2)",
+   "estalactites_largas": "gerado via Codex a partir de art/06-cavernas-menu.png e 02-ilha.png (prompt obj_cemiterio2)",
+   "algas_parede": "gerado via Codex a partir de art/06-cavernas-menu.png e 02-ilha.png (prompt obj_cemiterio2)",
+   "proa_presa": "gerado via Codex a partir de art/06-cavernas-menu.png e 02-ilha.png (prompt obj_cemiterio2)",
+   "pilar_rocha": "gerado via Codex a partir de art/06-cavernas-menu.png e 02-ilha.png (prompt obj_cemiterio2)",
+   "mastro": "gerado via Codex a partir de art/01-navegacao.png (prompt mastro)",
+   "comporta_cima_0": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_giro)",
+   "comporta_cima_1": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_giro)",
+   "comporta_cima_2": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_giro)",
+   "comporta_meio_0": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_giro)",
+   "comporta_meio_1": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_giro)",
+   "comporta_baixo_0": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_giro)",
+   "comporta_baixo_1": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_giro)",
+   "comporta_baixo_2": "gerado via Codex a partir de art/01-navegacao.png e 02-ilha.png (prompt obj_giro)",
+   "mesa_vela": "montada com as peças de mesa_vazia e mesa_jantar",
+   "mesa_simples": "montada com as peças de mesa_vazia e mesa_jantar"
+  },
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "ships/andorinha.png": {
+  "origem": "gerado via Codex a partir de art/01-navegacao.png (prompt teste_andorinha)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "ships/bote.png": {
+  "origem": "gerado via Codex a partir de art/02-ilha.png (prompt navio_bote)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "ships/casco_morto.png": {
+  "origem": "gerado via Codex a partir de art/03-porto-combate.png e 08-biomas.png (prompt navio_casco_morto)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "ships/corsario.png": {
+  "origem": "gerado via Codex a partir de art/03-porto-combate.png (prompt navio_corsario)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "ships/destroco_vivo.png": {
+  "origem": "gerado via Codex a partir de art/08-biomas.png (prompt obj_mar2)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "tiles/agua.png": {
+  "origem": "código próprio (tools/arte/tiles.py), cores de art/01-navegacao.png",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "tiles/areia.png": {
+  "origem": "gerado via Codex a partir de art/02, 03, 06 e 08 (prompt tiles); emenda feita por código",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "tiles/basalto.png": {
+  "origem": "gerado via Codex a partir de art/02, 03, 06 e 08 (prompt tiles); emenda feita por código",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "tiles/calcada.png": {
+  "origem": "gerado via Codex a partir de art/02, 03, 06 e 08 (prompt tiles); emenda feita por código",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "tiles/grama.png": {
+  "origem": "gerado via Codex a partir de art/02, 03, 06 e 08 (prompt tiles); emenda feita por código",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "tiles/madeira.png": {
+  "origem": "gerado via Codex a partir de art/02, 03, 06 e 08 (prompt tiles); emenda feita por código",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "tiles/musgo.png": {
+  "origem": "gerado via Codex a partir de art/02, 03, 06 e 08 (prompt tiles); emenda feita por código",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "tiles/piso_ruina.png": {
+  "origem": "gerado via Codex a partir de art/02, 03, 06 e 08 (prompt tiles); emenda feita por código",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "tiles/trilha.png": {
+  "origem": "gerado via Codex a partir de art/02, 03, 06 e 08 (prompt tiles); emenda feita por código",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "ui/botao.png": {
+  "origem": "gerado via Codex a partir de art/07-interface.png (prompt ui)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "ui/botao_ouro.png": {
+  "origem": "gerado via Codex a partir de art/07-interface.png (prompt ui)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "ui/moldura_madeira.png": {
+  "origem": "gerado via Codex a partir de art/07-interface.png (prompt ui)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "ui/moldura_pergaminho.png": {
+  "origem": "gerado via Codex a partir de art/07-interface.png (prompt ui)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "ui/moldura_slot.png": {
+  "origem": "gerado via Codex a partir de art/07-interface.png (prompt ui)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "ui/moldura_slot_ativa.png": {
+  "origem": "gerado via Codex a partir de art/07-interface.png (prompt ui)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
+ "ui/placa_titulo.png": {
+  "origem": "gerado via Codex a partir de art/07-interface.png (prompt ui)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ }
+}

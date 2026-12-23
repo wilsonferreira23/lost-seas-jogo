@@ -1,0 +1,58 @@
+{
+ "moldura_madeira": {
+  "fatia": [
+   30,
+   30,
+   30,
+   30
+  ]
+ },
+ "moldura_pergaminho": {
+  "fatia": [
+   20,
+   20,
+   20,
+   20
+  ]
+ },
+ "moldura_slot": {
+  "fatia": [
+   12,
+   12,
+   12,
+   12
+  ]
+ },
+ "moldura_slot_ativa": {
+  "fatia": [
+   12,
+   12,
+   12,
+   12
+  ]
+ },
+ "botao": {
+  "fatia": [
+   12,
+   12,
+   12,
+   12
+  ]
+ },
+ "botao_ouro": {
+  "fatia": [
+   12,
+   12,
+   12,
+   12
+  ]
+ },
+ "placa_titulo": {
+  "fatia": [
+   20,
+   36,
+   20,
+   36
+  ]
+ }
+}
