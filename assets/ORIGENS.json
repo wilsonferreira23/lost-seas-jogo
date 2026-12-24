@@ -174,8 +174,36 @@
   "licenca": "uso no projeto",
   "criado": "2026-12-23"
  },
+ "characters/nico_farinha.png": {
+  "origem": "characters/nico.png, farinha pintada por cima",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "characters/nico_farinha_poses.png": {
+  "origem": "characters/nico_poses.png, farinha pintada por cima",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
  "characters/nico_poses.png": {
   "origem": "gerado via Codex a partir de folha de caminhada (prompt nico_poses)",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "characters/nico_tala.png": {
+  "origem": "characters/nico.png, tala pintada por cima",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
+ "characters/nico_tala_poses.png": {
+  "origem": "characters/nico_poses.png, tala pintada por cima",
   "autoria": "LOST SEAS (arte original do projeto)",
   "ferramenta": "tools/arte",
   "licenca": "uso no projeto",
@@ -433,6 +461,13 @@
   "licenca": "uso no projeto",
   "criado": "2026-12-22"
  },
+ "items/trava.png": {
+  "origem": "recorte e giro de barra_selo em props/props.png",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "PIL",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
+ },
  "menu/ceu.png": {
   "origem": "referencias/codex/menu_ceu_mar.png",
   "autoria": "LOST SEAS (arte original do projeto)",
@@ -656,6 +691,24 @@
   "ferramenta": "tools/arte",
   "licenca": "uso no projeto",
   "criado": "2026-12-22"
+ },
+ "props/cena.png": {
+  "origem": {
+   "vela_longe": "navio ships/corsario.png reduzido",
+   "caranguejo": "desenhado à mão no código, nas cores do caranguejo de poca_mare",
+   "caranguejo_1": "desenhado à mão no código, nas cores do caranguejo de poca_mare",
+   "mastro_rasgado": "mastro com o pano rasgado desenhado no código, nas cores da vela enrolada",
+   "banca_queijo": "montado com caixa e queijo",
+   "estrela_agua": "desenhado no código",
+   "sol_na_agua": "desenhado no código",
+   "sol_na_agua_1": "desenhado no código",
+   "sol_na_agua_2": "desenhado no código",
+   "balanca_base": "recorte do pé de balanca"
+  },
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-23"
  },
  "props/props.png": {
   "origem": {
