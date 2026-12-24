@@ -174,19 +174,33 @@
   "licenca": "uso no projeto",
   "criado": "2026-12-23"
  },
+ "characters/nico_descalco.png": {
+  "origem": "characters/nico.png, botas trocadas por pele",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-24"
+ },
+ "characters/nico_descalco_poses.png": {
+  "origem": "characters/nico_poses.png, botas trocadas por pele",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-24"
+ },
  "characters/nico_farinha.png": {
   "origem": "characters/nico.png, farinha pintada por cima",
   "autoria": "LOST SEAS (arte original do projeto)",
   "ferramenta": "tools/arte",
   "licenca": "uso no projeto",
-  "criado": "2026-12-23"
+  "criado": "2026-12-24"
  },
  "characters/nico_farinha_poses.png": {
   "origem": "characters/nico_poses.png, farinha pintada por cima",
   "autoria": "LOST SEAS (arte original do projeto)",
   "ferramenta": "tools/arte",
   "licenca": "uso no projeto",
-  "criado": "2026-12-23"
+  "criado": "2026-12-24"
  },
  "characters/nico_poses.png": {
   "origem": "gerado via Codex a partir de folha de caminhada (prompt nico_poses)",
@@ -195,19 +209,33 @@
   "licenca": "uso no projeto",
   "criado": "2026-12-23"
  },
+ "characters/nico_sem_lenco.png": {
+  "origem": "characters/nico.png, descalço e com o lenço trocado por cabelo",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-24"
+ },
+ "characters/nico_sem_lenco_poses.png": {
+  "origem": "characters/nico_poses.png, descalço e com o lenço trocado por cabelo",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-24"
+ },
  "characters/nico_tala.png": {
   "origem": "characters/nico.png, tala pintada por cima",
   "autoria": "LOST SEAS (arte original do projeto)",
   "ferramenta": "tools/arte",
   "licenca": "uso no projeto",
-  "criado": "2026-12-23"
+  "criado": "2026-12-24"
  },
  "characters/nico_tala_poses.png": {
   "origem": "characters/nico_poses.png, tala pintada por cima",
   "autoria": "LOST SEAS (arte original do projeto)",
   "ferramenta": "tools/arte",
   "licenca": "uso no projeto",
-  "criado": "2026-12-23"
+  "criado": "2026-12-24"
  },
  "characters/pescador.png": {
   "origem": "gerado via Codex a partir de art/04-personagens.png (prompts gente_nova, figurantes_porto); passo derivado por código",
@@ -703,12 +731,13 @@
    "sol_na_agua": "desenhado no código",
    "sol_na_agua_1": "desenhado no código",
    "sol_na_agua_2": "desenhado no código",
-   "balanca_base": "recorte do pé de balanca"
+   "balanca_base": "recorte do pé de balanca",
+   "cama_nico_sem_lenco": "cama_nico sem o lenço"
   },
   "autoria": "LOST SEAS (arte original do projeto)",
   "ferramenta": "tools/arte",
   "licenca": "uso no projeto",
-  "criado": "2026-12-23"
+  "criado": "2026-12-24"
  },
  "props/props.png": {
   "origem": {
