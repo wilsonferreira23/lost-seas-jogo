@@ -412,6 +412,13 @@
   "licenca": "uso no projeto",
   "criado": "2026-12-22"
  },
+ "items/esquiva.png": {
+  "origem": "recorte das botas de cama_nico",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-22"
+ },
  "items/giro.png": {
   "origem": "gerado via Codex a partir da folha itens (prompt icones_golpes)",
   "autoria": "LOST SEAS (arte original do projeto)",
