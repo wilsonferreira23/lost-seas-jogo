@@ -319,7 +319,7 @@
   "autoria": "LOST SEAS (arte original do projeto)",
   "ferramenta": "tools/arte",
   "licenca": "uso no projeto",
-  "criado": "2026-12-23"
+  "criado": "2026-12-24"
  },
  "historia/ilha.png": {
   "origem": "gerado via Codex a partir de art/ e das folhas do jogo (prompt historia_ilha)",
