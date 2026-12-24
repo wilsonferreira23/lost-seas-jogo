@@ -112,11 +112,11 @@
   "criado": "2026-12-23"
  },
  "characters/estivador.png": {
-  "origem": "gerado via Codex a partir de art/04-personagens.png (prompts gente_nova, figurantes_porto); passo derivado por código",
+  "origem": "cabeça e braços redesenhados por tools/arte/estivador.py sobre a folha gerada antes",
   "autoria": "LOST SEAS (arte original do projeto)",
   "ferramenta": "tools/arte",
   "licenca": "uso no projeto",
-  "criado": "2026-12-23"
+  "criado": "2026-12-24"
  },
  "characters/extras.png": {
   "origem": "gerado via Codex a partir de art/personagens/adrian.png e art/03-porto-combate.png (prompts adrian_extra, figurantes)",
@@ -609,11 +609,11 @@
   "criado": "2026-12-23"
  },
  "portraits/estivador.png": {
-  "origem": "gerado via Codex a partir de art/04-personagens.png (prompt gente_nova)",
+  "origem": "rosto e cabelo refeitos por tools/arte/estivador.py sobre o retrato gerado antes e o de Nico",
   "autoria": "LOST SEAS (arte original do projeto)",
   "ferramenta": "tools/arte",
   "licenca": "uso no projeto",
-  "criado": "2026-12-22"
+  "criado": "2026-12-24"
  },
  "portraits/ines.png": {
   "origem": "gerado via Codex a partir de art/04-personagens.png (prompt gente_nova)",
