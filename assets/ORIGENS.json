@@ -132,6 +132,20 @@
   "licenca": "uso no projeto",
   "criado": "2026-12-23"
  },
+ "characters/ines_atadura.png": {
+  "origem": "characters/ines.png, atadura pintada por cima",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-24"
+ },
+ "characters/ines_atadura_poses.png": {
+  "origem": "characters/ines_poses.png, atadura pintada por cima",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-24"
+ },
  "characters/ines_poses.png": {
   "origem": "gerado via Codex a partir de folha de caminhada (prompt ines_poses)",
   "autoria": "LOST SEAS (arte original do projeto)",
@@ -152,6 +166,20 @@
   "ferramenta": "tools/arte",
   "licenca": "uso no projeto",
   "criado": "2026-12-23"
+ },
+ "characters/mara_tipoia.png": {
+  "origem": "characters/mara.png, tipoia pintada por cima",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-24"
+ },
+ "characters/mara_tipoia_poses.png": {
+  "origem": "characters/mara_poses.png, tipoia pintada por cima",
+  "autoria": "LOST SEAS (arte original do projeto)",
+  "ferramenta": "tools/arte",
+  "licenca": "uso no projeto",
+  "criado": "2026-12-24"
  },
  "characters/mercadora.png": {
   "origem": "gerado via Codex a partir de art/04-personagens.png (prompts gente_nova, figurantes_porto); passo derivado por código",
